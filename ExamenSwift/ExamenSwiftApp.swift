@@ -1,10 +1,3 @@
-//
-//  ExamenSwiftApp.swift
-//  ExamenSwift
-//
-//  Created by Ousmaal Sami on 20/02/2026.
-//
-
 import SwiftUI
 
 @main

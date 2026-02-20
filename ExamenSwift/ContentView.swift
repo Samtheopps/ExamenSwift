@@ -1,21 +1,14 @@
-//
-//  ContentView.swift
-//  ExamenSwift
-//
-//  Created by Ousmaal Sami on 20/02/2026.
-//
-
 import SwiftUI
 
 struct ContentView: View {
+    @AppStorage("isOnboarding") var isOnboarding: Bool = true
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        if isOnboarding {
+            OnboardingView()
+        } else {
+            FruitListView()
         }
-        .padding()
     }
 }
 
